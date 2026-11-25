@@ -36,6 +36,11 @@ const skills = [
             { name: "Socket.IO", icon: "https://static.cdnlogo.com/logos/s/14/socket-io.svg" },
             { name: "Postman", icon: "https://img.icons8.com/external-tal-revivo-shadow-tal-revivo/48/external-postman-is-the-only-complete-api-development-environment-logo-shadow-tal-revivo.png" },
             { name: "Jira", icon: "https://img.icons8.com/color/48/jira.png" },
+            { name: "Kafka", icon: "https://img.icons8.com/material-outlined/48/apache-kafka.png" },
+            { name: "Firebase", icon: "https://img.icons8.com/color/48/firebase.png" },
+            { name: "AWS", icon: "https://img.icons8.com/color/48/amazon-web-services.png" },
+            { name: "Kubernetes", icon: "https://img.icons8.com/color/48/kubernetes.png" },
+            { name: "FFmpeg", icon: "https://img.icons8.com/color/48/ffmpeg.png" },
         ],
     },
     {

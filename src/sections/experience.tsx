@@ -11,10 +11,10 @@ export default function Experience() {
             position: "Software Engineer",
             location: "Remote (Contractor)",
             points: [
-                "Engineer software features for the Aquabuildr and HOTNHEAVY! platforms as an independent contractor, covering the full software development lifecycle from requirements through deployment.",
-                "Partner with the Lead Project Manager and U.S.-based stakeholders across time zones, participating in sprint planning, standups, and retrospectives tracked in Jira.",
-                "Build and maintain backend services and RESTful APIs, enforcing coding standards and code review practices and upholding automated test coverage for production reliability.",
-                "Troubleshoot and resolve production issues, ensuring consistent, on-time delivery of sprint commitments and project milestones.",
+                "Core backend contributor to HOTNHEAVY!'s live radio platform (NestJS, MongoDB, BullMQ, Kafka, Socket.IO), authoring roughly half of all commits to the core API — covering live broadcast queueing, authentication, account lifecycle, and content-moderation workflows.",
+                "Build and maintain Aquabuildr's social backend (NestJS, MongoDB/Mongoose, JWT with Google/Apple Sign-In, Firebase, AWS S3) powering tanks, feeds, follows, discussions, and subscription billing for an aquarium-hobbyist community app.",
+                "Ship admin tooling across both platforms' Next.js control panels (TanStack Query/Table, Zustand, Redux Toolkit, Radix UI) — including account-status controls, session revocation, subscription visibility, and moderation review for songs, albums, and tracks.",
+                "Designed a reusable NestJS chat/WebRTC module (REST and WebSocket gateways for messaging, presence, typing, and call signaling, backed by Redis and MongoDB) for plug-in use across services.",
             ],
         },
         {
@@ -23,9 +23,9 @@ export default function Experience() {
             position: "Mid-Level Backend Developer",
             location: "Kathmandu, Nepal (Full-Time)",
             points: [
-                "Developed backend services and RESTful APIs for the Aquabuildr and HOTNHEAVY! platforms as a Mid-Level Backend Developer, reporting to the Lead Engineer, CTO, and Project Manager.",
-                "Collaborated with cross-functional engineering teams to design, build, and maintain scalable, database-driven backend systems.",
-                "Contributed to code quality, technical documentation, and knowledge sharing within a full-time, in-house software development team.",
+                "Developed and maintained the Aquabuildr (NestJS, MongoDB/Mongoose, JWT, Firebase, AWS S3) and HOTNHEAVY! (NestJS, MongoDB, BullMQ, Kafka, Socket.IO) backend APIs, reporting to the Lead Engineer, CTO, and Project Manager.",
+                "Implemented account lifecycle features (deactivation/reactivation) and FFmpeg-based media processing across multi-cloud storage (AWS S3, Google Cloud Storage, Azure Blob) for HOTNHEAVY!'s live radio platform.",
+                "Collaborated with cross-functional engineering teams to design scalable, queue-driven backend systems supporting real-time broadcast and social features.",
             ],
         },
         {
